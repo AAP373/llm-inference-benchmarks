@@ -13,3 +13,9 @@ Benchmarking LLM inference: latency, throughput and memory on real GPUs.
 - Compute capability: 7.5
 - Total memory (GB): 15.64
 - SMs: 40
+- CPU: Intel(R) Xeon(R) CPU @ 2.00GHz
+- Physical CPU cores: 1
+- Logical CPUs 2
+- CPUs available to this process: 2
+- System RAM: {psutil.virtual_memory().total/1024**3:.2f} GiB
+
